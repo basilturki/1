@@ -1,0 +1,9 @@
+BASIL1=[1,2,3,4,5]
+BASIL2=[10,20,30]
+def BASIL3(BASIL4):
+    return{"mean":sum(BASIL4)/len(BASIL4),"max":max(BASIL4)}
+BASIL5=BASIL3(BASIL1)
+BASIL6=BASIL3(BASIL2)
+
+print("A:",BASIL5)
+print("B:",BASIL6)
